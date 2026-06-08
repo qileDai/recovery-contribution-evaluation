@@ -1,0 +1,24 @@
+{
+  "name": "recovery-contribution-evaluation",
+  "version": "1.0.0",
+  "description": "恢复贡献评估服务 - 光伏电站发电偏差归因与运维排程运营系统",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@solidjs/router": "^0.14.10",
+    "solid-js": "^1.9.3"
+  },
+  "devDependencies": {
+    "jsdom": "^29.1.1",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7",
+    "vite-plugin-solid": "^2.11.0",
+    "vitest": "^3.0.2"
+  }
+}
